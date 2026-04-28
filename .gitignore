@@ -1,0 +1,14 @@
+target/
+*.class
+*.jar
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+*.local
+logs/
+*.log
+docker/data/
+node_modules/
